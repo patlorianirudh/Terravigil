@@ -75,7 +75,7 @@ On Linux or macOS, use `python3.12` in place of `py -3.12`.
 | [`inference/`](inference) | Bundled YOLO weights and runner |
 | [`hardware/`](hardware) | Onboard camera and metal detector code, wiring photos |
 
-More: [setup](START_HERE.md) · [court demo](COURT_DEMO.md) · [developer notes](docs/APP_NOTES.md) · [third-party notices](THIRD_PARTY_NOTICES.md)
+More: [setup](START_HERE.md) · [court demo](COURT_DEMO.md) · [developer notes](docs/APP_NOTES.md) · [third-party notices](THIRD_PARTY_NOTICES.md) · [paper draft](paper.md)
 
 ## Team
 
