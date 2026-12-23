@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="TerraVigil: drone-assisted landmine survey">
+<rect width="1280" height="360" rx="24" fill="#0f1412"/>
+<g stroke="#1f2a25" stroke-width="1"><path d="M0 90H1280M0 180H1280M0 270H1280M160 0V360M320 0V360M480 0V360M640 0V360M800 0V360M960 0V360M1120 0V360"/></g>
+<g fill="none" stroke="#addcbb">
+<circle cx="1040" cy="180" r="130" opacity=".18"/><circle cx="1040" cy="180" r="88" opacity=".3"/><circle cx="1040" cy="180" r="46" opacity=".5"/>
+<path d="M940 270V110q0-18 25-18t25 18v140q0 18 25 18t25-18V110q0-18 25-18t25 18v160" stroke-width="2" stroke-dasharray="7 7"/>
+</g>
+<circle cx="965" cy="150" r="9" fill="#7fe3f5"/><circle cx="1065" cy="236" r="9" fill="#7fe3f5"/>
+<path d="M1105 126h28M1119 112v28" stroke="#ffb45e" stroke-width="7"/>
+<path d="M1015 184l16-16 16 16-16 16z" fill="#2a1230" stroke="#e59cff" stroke-width="4"/>
+<g font-family="Segoe UI,Inter,Arial,sans-serif">
+<text x="80" y="118" fill="#7f9388" font-size="20" letter-spacing="6">GEOSPATIAL INTELLIGENCE</text>
+<text x="76" y="200" fill="#eef4f0" font-size="84" font-weight="700">TerraVigil<tspan fill="#addcbb">.</tspan></text>
+<text x="80" y="248" fill="#addcbb" font-size="28">Drone-assisted landmine survey and evidence review</text>
+<text x="80" y="292" fill="#7f9388" font-size="19">Camera  ·  Metal detector  ·  Pixhawk GPS  ·  Live map  ·  Reports</text>
+</g>
+</svg>

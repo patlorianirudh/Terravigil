@@ -1,0 +1,1 @@
+{"version":1,"collections":{},"indexes":{"rag_embeddings":[{"keys":{"kind":1,"mission_id":1,"generation":1},"name":"rag_kind_mission_generation"},{"keys":{"mission_id":1,"generation":1,"source_type":1,"record_id":1,"chunk_index":1},"name":"rag_chunk_identity","unique":true,"partialFilterExpression":{"kind":"chunk"}}]}}
